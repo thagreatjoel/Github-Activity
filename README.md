@@ -37,18 +37,19 @@ Usage
 Run the CLI tool with a GitHub username:
 
 ```bash
-node index.js <username>```
+node index.js <username>
+
 
 Example:
 
-```node bash
-index.js thagreatjoel ```
+node index.js thagreatjoel
+```
 
 
 ---
 
 Example Output
-
+[!ss]()
 
 
 ---
